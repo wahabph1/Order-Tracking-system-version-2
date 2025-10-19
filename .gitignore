@@ -1,0 +1,11 @@
+# Dependency directories
+my-app/node_modules/
+
+# Build outputs
+my-app/build/
+
+# Logs
+*.log
+
+# Env
+my-app/.env
